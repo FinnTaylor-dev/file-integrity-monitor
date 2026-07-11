@@ -45,7 +45,8 @@ pip3 install -r requirements.txt
 ## Usage
 
 Configure files inside of `config.py`
-```bash python3 monitor.py
+```bash
+python3 monitor.py
 ```
 
 

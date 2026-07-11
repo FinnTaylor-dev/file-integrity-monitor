@@ -14,4 +14,4 @@ LOG_FILE = os.path.join(DATA_DIR, "log.txt")
 
 # ntfy implementation
 
-NTFY_URL = "https://ntfy.sh/fim_cvrpPZ8EmGHXoZRG"
+NTFY_URL = "https://ntfy.sh/fim_test"
