@@ -1,0 +1,3 @@
+# file integrity monitoring tool - dependencies
+watchdog>=4.0.0
+requests
