@@ -3,6 +3,8 @@
 A python based tool to detect unauthorised file changes, deletions or modifications in real time.
 FIM are used to detect unauthorized changes to critical files and system configurations, helping to identify potential security breaches and ensuring compliance with regulations. They continuously monitor and alert on modifications, providing a layer of protection against cyberattacks.
 
+View the whole writeup [here](https://pinxi.envs.net/projects/fim/)
+
 ## Features
 - Real time monitoring of specified directories with subdirectory support.
 - SHA-256 hashing for file integrity checks.
